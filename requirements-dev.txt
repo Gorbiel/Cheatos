@@ -4,5 +4,5 @@
 # Dev/test dependencies
 pytest>=7.0.0
 pylint>=3.0.0
-twine>=5.0.0
+twine>=6.2.0
 build>=1.0.3
